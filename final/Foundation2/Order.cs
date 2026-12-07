@@ -41,7 +41,7 @@ public class Order
         string label = "PACKING LABEL:\n";
         foreach (Product product in _products)
         {
-            label += product.GetPackingId();
+            label += product.GetPackingId() + "\n";
         }
         return label;
     }
