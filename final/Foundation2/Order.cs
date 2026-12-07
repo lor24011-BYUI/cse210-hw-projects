@@ -6,10 +6,9 @@ public class Order
     private List<Product> _products = new List<Product>();
     private Customer _customer;
 
-    public Order(Customer customer, List<Product> products)
+    public Order(Customer customer)
     {
         _customer = customer;
-        _products = products;
     }
     public void AddProduct(Product product) 
     { 
@@ -23,16 +22,26 @@ public class Order
         {
             subtotal += product.GetTotalCost();
         }
-        double shipping = _customer.LivesInUSA() ? 5.0 : 35.0;
+        double shipping;
+        if (_customer.LivesInUSA())
+        {
+            shipping = 5.0;
+        }
+        else
+        {
+            shipping = 35.0;
+        }
+
+        // Total Cost
         return subtotal + shipping;
     }
 
     public string GetPackingLabel()
     {
         string label = "PACKING LABEL:\n";
-        foreach (Product p in _products)
+        foreach (Product product in _products)
         {
-            label += p.GetPackingLine() + "\n";
+            label += product.GetPackingId();
         }
         return label;
     }

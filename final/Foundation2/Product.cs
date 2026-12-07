@@ -24,8 +24,45 @@ public class Product
         return _pricePerUnit * _quantity;
     }
 
-    public string GetPackingLine()
+    // Getters and setters
+
+    // Name
+    public string GetName()
+    {
+        return _name;
+    }
+    public void SetName(string name)
+    {
+        _name = name;
+    }
+
+    // Packing ID
+    public string GetPackingId()
     {
         return $"{_name} (ID: {_productId})";
+    }
+    public void SetProductId(string productId)
+    {
+        _productId = productId;
+    }
+
+    // Price Per Unit
+    public double GetPricePerUnit()
+    {
+        return _pricePerUnit;
+    }
+    public void SetPricePerUnit(double price)
+    {
+        _pricePerUnit = price;
+    }
+
+    // Quantity
+    public int GetQuantity()
+    {
+        return _quantity;
+    }
+    public void SetQuantity(int quantity)
+    {
+        _quantity = quantity;
     }
 }

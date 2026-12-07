@@ -8,7 +8,7 @@ class Program
 
         Address address1 = new Address("123 Main Street", "Rexburg", "ID", "USA");
         Customer customer1 = new Customer("Alice Jhonson", address1);
-        Order order1 = new Order(customer1, products);
+        Order order1 = new Order(customer1);
 
         // Order details
         order1.AddProduct(new Product("Wireless Ergonomic Mouse", "MSE-101", 29.99, 2)); 
@@ -18,7 +18,7 @@ class Program
         // Order 2: Canada Customer
         Address address2 = new Address("456 Maple Leaf Ave", "Toronto", "ON", "Canada"); 
         Customer customer2 = new Customer("Bob Smith", address2); 
-        Order order2 = new Order(customer2, ); 
+        Order order2 = new Order(customer2); 
 
         // Order details
         order2.AddProduct(new Product("UltraWide 27 Monitor", "MON-502", 249.99, 1)); 
