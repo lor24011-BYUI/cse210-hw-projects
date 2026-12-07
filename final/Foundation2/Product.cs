@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-public class Products
+public class Product
 {
     // Attributes
     private string _name;
