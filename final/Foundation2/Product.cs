@@ -10,7 +10,7 @@ public class Product
     private int _quantity;
 
     // Constructor
-     public void Product(string name, string productId, double pricePerUnit, int quantity)
+     public Product(string name, string productId, double pricePerUnit, int quantity)
     {
         _name = name;
         _productId = productId;

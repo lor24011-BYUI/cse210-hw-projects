@@ -8,7 +8,7 @@ class Program
 
         Address address1 = new Address("123 Main Street", "Rexburg", "ID", "USA");
         Customer customer1 = new Customer("Alice Jhonson", address1);
-        Order order1 = new Order(customer1);
+        Order order1 = new Order(customer1, products);
 
         // Order details
         order1.AddProduct(new Product("Wireless Ergonomic Mouse", "MSE-101", 29.99, 2)); 

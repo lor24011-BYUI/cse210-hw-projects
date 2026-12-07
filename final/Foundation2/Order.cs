@@ -11,6 +11,10 @@ public class Order
         _customer = customer;
         _products = products;
     }
+    public void AddProduct(Product product) 
+    { 
+        _products.Add(product); 
+    }
 
     public double CalculateTotalCost()
     {
@@ -35,6 +39,6 @@ public class Order
 
     public string GetShippingLabel()
     {
-        return $"SHIPPING LABEL:\n{_customer.GetName()}\n{_customer.GetAddress().GetFormattedAddress()}";
+        return $"SHIPPING LABEL:\n{_customer.GetName()}\n{_customer.GetAddress()}";
     }
 }
