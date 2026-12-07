@@ -28,7 +28,7 @@ public class Video
         return _comments.Count;
     }
 
-    public void Display()
+    public void DisplayVideo()
     {
         Console.WriteLine($"Title: {_title}/nAuthor: {_author}/nLength {_length}");
         Console.WriteLine($"Total Comments: {GetCommentCount()}");
