@@ -30,7 +30,7 @@ public class Video
 
     public void DisplayVideo()
     {
-        Console.WriteLine($"Title: {_title}\nAuthor: {_author}\nLength {_length}");
+        Console.WriteLine($"Title: {_title}\nAuthor: {_author}\nLength {_length} Seconds:{_length / 60} Min {_length % 60}Sec");
         Console.WriteLine($"Total Comments: {GetCommentCount()}");
         Console.WriteLine("Comments:");
 

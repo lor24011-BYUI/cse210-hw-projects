@@ -22,6 +22,15 @@ class Program
         video2.AddComment(new Comment("George", "Super helpful video. Subscribed!"));
         videos.Add(video2);
 
+        // Video 3
+        Video video3 = new Video("Building a Console App in .NET", "DevLeader", 900);
+        video3.AddComment(new Comment("Hannah", "The step-by-step walkthrough was excellent."));
+        video3.AddComment(new Comment("Ian", "Nice structure and clean class design.")); 
+        video3.AddComment(new Comment("Julia", "Looking forward to part 2!")); 
+        video3.AddComment(new Comment("Kevin", "Awesome content as always.")); 
+        videos.Add(video3);
+        
+        // Display each video and comments
         foreach (Video video in videos)
         {
             video.DisplayVideo();
