@@ -24,12 +24,12 @@ public class Running : Activity
 
     public override double GetSpeed()
     {
-        return (_distance / GetLengthInMinutes()) * 60;
+        return (_distance / GetLengthInMinutes) * 60;
     }
 
     public override double GetPace()
     {
-        return GetLengthInMinutes() / _distance;
+        return GetLengthInMinutes / _distance;
     }
 
 }

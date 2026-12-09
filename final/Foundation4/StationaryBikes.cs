@@ -18,7 +18,7 @@ public class StationaryBikes : Activity
     
     public override double GetDistance()
     {
-        return (_speed * GetLengthInMinutes()) / 60.0;
+        return (_speed * GetLengthInMinutes) / 60.0;
     }
 
     public override double GetSpeed()

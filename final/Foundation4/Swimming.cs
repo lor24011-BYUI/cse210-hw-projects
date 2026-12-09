@@ -23,11 +23,11 @@ public class Swimming : Activity
 
     public override double GetSpeed()
     {
-        return (GetDistance() / GetLengthInMinutes()) * 60;
+        return (GetDistance() / GetLengthInMinutes) * 60;
     }
     
     public override double GetPace()
     {
-        return GetLengthInMinutes() / GetDistance();
+        return GetLengthInMinutes / GetDistance();
     }
 }

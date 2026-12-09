@@ -34,8 +34,8 @@ public abstract class Activity
     public abstract double GetPace();
 
     // Summary Getter
-    public virtual string GetSummary();
+    public virtual string GetSummary()
     {
-        return $"{_date} {GetType().Name} ({_lengthInMinutes} min) - Distance: {GetDistance():F2} Kmeters, Speed: {GetSpeed():F2} kmh, Pace: {GetPace():F2} min per km"; 
+        return $"{_date} {GetType().Name} ({_lengthInMinutes} min) - Distance: {GetDistance():F2} Kmeters, Speed: {GetSpeed():F2} km/h, Pace: {GetPace():F2} min per km"; 
     }
 }
