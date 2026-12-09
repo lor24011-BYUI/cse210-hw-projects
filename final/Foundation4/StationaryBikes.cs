@@ -1,7 +1,8 @@
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 
-public class StationaryBikes
+public class StationaryBikes : Activity
 {
     // Attributes
     private double _speed;
@@ -29,6 +30,6 @@ public class StationaryBikes
     {
         return 60.0 / _speed;
     }
-    
+
 
 }

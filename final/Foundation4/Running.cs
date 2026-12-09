@@ -1,8 +1,9 @@
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Diagnostics.CodeAnalysis;
 
-public class Running
+public class Running : Activity
 {
     // Attributes
     private double _distance; // kMeters
