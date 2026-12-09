@@ -4,11 +4,31 @@ using System.Collections.Generic;
 public class StationaryBikes
 {
     // Attributes
+    private double _speed;
 
     // Constructor
+    public StationaryBikes(string date, int lengthInMinutes, double speed)
+        : base(date, lengthInMinutes)
+    {
+        _speed = speed;
+    }
 
     // Methods
     
+    public override double GetDistance()
+    {
+        return (_speed * GetLengthInMinutes()) / 60.0;
+    }
 
-    // Getters and Setters
+    public override double GetSpeed()
+    {
+        return _speed;
+    }
+
+    public override double GetPace()
+    {
+        return 60.0 / _speed;
+    }
+    
+
 }
