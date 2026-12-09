@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 
 class Program
 {
@@ -13,7 +14,7 @@ class Program
         Lecture lecture = new Lecture(
             "AI in Modern Software Engineering",
             "A keynote lecture exploring how machine learning is reshaping developer workflows.",
-            "October 15, 2026",
+            "October 15 2026",
             "7:00 PM",
             addr1,
             "Dr. Alan Turing",
@@ -22,9 +23,9 @@ class Program
 
        // Reception
        Reception reception = new Reception( 
-            "Tech Networking &amp; Gala", 
-            "An evening of networking, dinner, and awards for regional software teams.", 
-            "November 5, 2026", 
+            "Tech Networking amp; Gala", 
+            "An evening of networking dinner and awards for regional software teams.", 
+            "November 5 2026", 
             "6:30 PM", 
             addr2, 
             "rsvp@technetworking.org" 
@@ -33,11 +34,11 @@ class Program
         // OutdoorGathering
         OutdoorGathering outdoor = new OutdoorGathering( 
             "Community Fall Festival", 
-            "Family-friendly outdoor event with live music, food trucks, and lawn games.", 
-            "October 24, 2026", 
+            "Family-friendly outdoor event with live music food trucks and lawn games.", 
+            "October 24 2026", 
             "2:00 PM", 
             addr3, 
-            "Partly cloudy, 65°F with light breeze" 
+            "Partly cloudy 65°F with light breeze" 
         );
 
         // Event List

@@ -14,6 +14,9 @@ public class Event
     {
         _title = title;
         _description = description;
+        _date = date;
+        _time = time;
+        _address = address;
     }
 
     // Methods
